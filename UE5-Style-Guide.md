@@ -283,7 +283,7 @@ When naming an asset, use these tables to determine the prefix and suffix to use
 | Structure               | F or S     |            | No underscore.                   |
 | Tutorial Blueprint      | TBP_       |            |                                  |
 | Widget Blueprint        | WBP_       |            |                                  |
-| Gamemode                | BPG_       |            |                                  |
+| Gamemode                | GM_       |            |                                  |
 
 <a name="anc-materials"></a>
 <a name="1.3.5"></a>
