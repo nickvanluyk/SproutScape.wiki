@@ -201,6 +201,8 @@ When naming an asset, use these tables to determine the prefix and suffix to use
 
 > 1.3.8 [Paper 2D](#anc-paper2d)
 
+> 1.3.8.1 [Paper ZD](#anc-paperzd)
+
 > 1.3.9 [Physics](#anc-physics)
 
 > 1.3.10 [Sound](#anc-sounds)
@@ -281,6 +283,7 @@ When naming an asset, use these tables to determine the prefix and suffix to use
 | Structure               | F or S     |            | No underscore.                   |
 | Tutorial Blueprint      | TBP_       |            |                                  |
 | Widget Blueprint        | WBP_       |            |                                  |
+| Gamemode                | BPG_       |            |                                  |
 
 <a name="anc-materials"></a>
 <a name="1.3.5"></a>
@@ -369,6 +372,16 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 | Sprite Atlas Group      | SPRG_      |            |                                  |
 | Tile Map                | TM_        |            |                                  |
 | Tile Set                | TS_        |            |                                  |
+
+<a name="anc-paperzd"></a>
+<a name="1.3.8.1"></a>
+### 1.3.8.1 Paper ZD
+
+| Asset Type              | Prefix     | Suffix     | Notes                            |
+| ----------------------- | ---------- | ---------- | -------------------------------- |
+| Animation Source        | AS_        |            |                                  |
+| Player ZD Character     | BPZD_      |            |                                  |
+
 
 <a name="anc-physics"></a>
 <a name="1.3.9"></a>
