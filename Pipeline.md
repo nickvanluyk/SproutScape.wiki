@@ -48,6 +48,8 @@ More information can be found [here](https://github.com/LeonKDev/Proef_Proeven/w
 ## 📜 **Conventions**
 - **[Git conventions](https://github.com/spookyboy2000/SproutScape/wiki/Gitflow)**  
 - **[Code conventions](https://github.com/spookyboy2000/SproutScape/wiki/UE5-Style-Guide)**  
+- **[Asset naming conventions](https://github.com/spookyboy2000/SproutScape/wiki/UE5-Style-Guide#12-asset-naming-conventions)**  
+- **[Folder structure](https://github.com/spookyboy2000/SproutScape/wiki/UE5-Style-Guide#2-content-directory-structure)**  
 
 ---
 
