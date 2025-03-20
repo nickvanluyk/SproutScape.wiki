@@ -5,16 +5,22 @@ Welkom bij de officiële wiki voor **SproutScape**! Hier vind je alle belangrijk
 ---
 
 ## 📂 Projectdocumentatie
-- [📜 Functioneel Ontwerp](#)
-- [🛠️ Technisch Ontwerp](#)
+- [📜 Functioneel Ontwerp](https://github.com/spookyboy2000/SproutScape/wiki/Functioneel-Ontwerp)
+
+- [🛠️ Technisch Ontwerp](https://github.com/spookyboy2000/SproutScape/wiki/Technisch-Ontwerp)
+
 - [📝 Code Conventions](https://github.com/spookyboy2000/SproutScape/wiki/UE5-Style-Guide)
-- [📦 Pipeline Overzicht](#)
-- [🔄 Versiebeheer Conventies](#)
+
+- [📦 Pipeline Overzicht](https://github.com/spookyboy2000/SproutScape/wiki/Pipeline)
+
+- [🔄 Versiebeheer Conventies](https://github.com/spookyboy2000/SproutScape/wiki/Gitflow)
 
 ## 🏗️ Projectmanagement
-- [📑 Notulen](#)
-- [📅 Agile Planning](#)
-- [🎥 Test Footage](#)
+- [📑 Notulen](https://github.com/spookyboy2000/SproutScape/wiki/Notulen)
+
+- [📅 Agile Planning](https://github.com/spookyboy2000/SproutScape/wiki/Agile-Planning)
+
+- [🎥 Test Footage](https://github.com/spookyboy2000/SproutScape/wiki/Testfootage)
 
 ---
 
