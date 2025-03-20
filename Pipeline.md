@@ -41,7 +41,7 @@ We use a Discord bot for:
 
 ## 📅 **SCRUM**
 We use **Trello** for project management.  
-More information can be found [here](https://github.com/LeonKDev/Proef_Proeven/wiki/SCRUM).
+More information can be found [here](https://github.com/spookyboy2000/SproutScape/wiki/Scrum).
 
 ---
 
