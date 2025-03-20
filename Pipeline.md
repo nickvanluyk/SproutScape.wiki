@@ -15,13 +15,13 @@ De ontwikkelingspipeline bestaat uit de volgende fasen:
 ---
 
 ## 🎭 **Roles**
-| Role              | Name                 | Description                                                                                              | 
-| --------------    | -----------          | -------------------------------------------------------------------------------------------------------- | 
-| Scrum Master      | Colin, Reserve: Bas  | Planning, keeping track of Trello and leads stand up and stand down.                                     |
-| Product Owner     | Bas, Reserve: Nick   | Communication with the client.                                                                           |
-| Note Taker        | Osa                  | Taking notes during meetings, daily SCRUM, sprint planning, sprint reviews and sprint retro's.           | 
-| Dev lead          | Nick, Reserve: Bas   | Checking code on conventions and monitoring development progress.                                        | 
-| Art lead          | Yentl, Reserve: Milan| Checking art on conventions and monitoring artists' progress.                                            |
+| Role              | Name                     | Description                                                                                            | 
+| --------------    | -----------              | -------------------------------------------------------------------------------------------------------| 
+| Scrum Master      | Colin, Reserve: Bas      | Planning, keeping track of Trello and leads stand up and stand down.                                   |
+| Product Owner     | Bas, Reserve: Nick       | Communication with the client.                                                                         |
+| Note Taker        | Osa                      | Taking notes during meetings, daily SCRUM, sprint planning, sprint reviews and sprint retro's.         | 
+| Dev lead          | Nick, Reserve: Bas       | Checking code on conventions and monitoring development progress.                                      |
+| Art lead          | Yentl, Reserve: Milan    | Checking art on conventions and monitoring artists' progress.                                          |
 
 ---
 
