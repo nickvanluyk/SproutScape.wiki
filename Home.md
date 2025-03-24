@@ -5,8 +5,8 @@ Welcome to the official wiki for **SproutScape**! Here, you will find all the im
 ---  
 
 ## 📂 Project Documentation  
-- [📜 Functional Design](https://github.com/spookyboy2000/SproutScape/wiki/Functioneel-Ontwerp)  
-- [🛠️ Technical Design](https://github.com/spookyboy2000/SproutScape/wiki/Technisch-Ontwerp)  
+- [📜 Functional Design](https://github.com/spookyboy2000/SproutScape/wiki/Functional-Design)  
+- [🛠️ Technical Design](https://github.com/spookyboy2000/SproutScape/wiki/Technical-Design)  
 - [📝 Code Conventions](https://github.com/spookyboy2000/SproutScape/wiki/UE5-Style-Guide)  
 - [📦 Pipeline Overview](https://github.com/spookyboy2000/SproutScape/wiki/Pipeline)  
 - [🔄 Version Control Conventions](https://github.com/spookyboy2000/SproutScape/wiki/Gitflow)  
