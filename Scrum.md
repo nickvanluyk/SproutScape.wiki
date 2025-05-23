@@ -38,4 +38,4 @@ A task is considered "done" when:
 
 ---
 
-**More information can be found [here](https://github.com/spookyboy2000/SproutScape/wiki).**
+**More information can be found on the trello page [here](https://trello.com/b/rJ5s5Cjs).**
