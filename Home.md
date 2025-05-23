@@ -10,10 +10,7 @@ Welcome to the official wiki for **SproutScape**! Here, you will find all the im
 - [📝 Code Conventions](https://github.com/spookyboy2000/SproutScape/wiki/UE5-Style-Guide)  
 - [📦 Pipeline Overview](https://github.com/spookyboy2000/SproutScape/wiki/Pipeline)  
 - [🔄 Version Control Conventions](https://github.com/spookyboy2000/SproutScape/wiki/Gitflow)  
-
-## 🏠 Project Management   
-- [📅 Agile Planning](https://github.com/spookyboy2000/SproutScape/wiki/Agile-Planning)  
-- [🎥 Test Footage](https://github.com/spookyboy2000/SproutScape/wiki/Testfootage)  
+- [🎥 Test Footage](https://github.com/spookyboy2000/SproutScape/wiki/Testfootage) 
 
 ---  
 
