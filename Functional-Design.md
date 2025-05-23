@@ -67,6 +67,10 @@ stateDiagram-v2
 
 ![UI Mockup](path/to/ui-mockup.png)
 
+![pic](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/image.png)
+
+![pic](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/Sproutscape_MainMenu_image.png)
+
 ---
 
 ## 5. ⚙️ Game Systems
@@ -103,12 +107,6 @@ stateDiagram-v2
   - Level Select UI
   - Sound Options Slider
 
-### Example Assets
-
-![Character Sprite](path/to/2d-sprite.png)  
-![3D Player Model](path/to/3d-model.png)  
-🎵 [Music Sample](path/to/music.mp3)
-
 ---
 
 ## 7. 💻 Technical Considerations
@@ -124,8 +122,8 @@ stateDiagram-v2
 ## 8. 📹 Playtest Feedback Summary
 
 - **Test Footage**:  
-  🎥 [YouTube Playtest Video](#)  
-  📘 [GitHub Feedback Page](#)
+  🎥 [YouTube Playtest Video](https://youtu.be/vc3LqmHvPKY)  
+  📘 [GitHub Feedback Page](https://github.com/spookyboy2000/SproutScape/wiki/Testfootage)
 
 - **Testers**: 2 (targeting casual & experienced players)
 
@@ -153,13 +151,7 @@ stateDiagram-v2
 
 ## 🔗 Additional Resources
 
-- 🔧 [GitHub Repository](#)  
-- 📄 [Extended Design Document](#)  
-- 🎬 [Playtest Feedback Page](#)
+- 🔧 [GitHub Repository](https://github.com/spookyboy2000/SproutScape)  
+- 📄 [Extended Design Document](https://github.com/spookyboy2000/SproutScape/wiki/Technical-Design)  
+- 🎬 [Playtest Feedback Page](https://github.com/spookyboy2000/SproutScape/wiki/Testfootage)
 
----
-
-## ✅ Next Steps
-- Upload diagrams and screenshots  
-- Replace placeholder media links  
-- Add any unresolved test feedback or new levels
