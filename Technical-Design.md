@@ -90,15 +90,6 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 - Uses Enhanced Input system
 - Separate mappings for 2D and 3D players
 
-### Save System
-
-- SaveGame Blueprint class
-- Stores player progress and puzzle states
-
-### Level Streaming
-
-- Used for loading puzzle zones efficiently
-- Triggers placed in level to manage transitions
 
 ---
 
@@ -110,16 +101,4 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 - **Sprite not rendering**: Check camera setup and sprite orientation.
 - **Network lag**: Minimize Tick usage and use RPCs wisely.
 
----
-
-## Roadmap
-
--
-
----
-
-## Contact
-
-**Developer:** Bas Klaichid\
-**Email:** basklaichid\@gmail.com
 
