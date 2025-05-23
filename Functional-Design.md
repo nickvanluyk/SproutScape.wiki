@@ -33,19 +33,19 @@ This document describes the design and functionality of **SproutScape**, a coope
 
 ## 3. 🔄 Game Flow Diagram
 
-> _Replace the placeholder below with your actual diagram once created._
-
-![Game Flow Diagram](path/to/diagram.png)
-
-[Main Menu]
-↓
-[Player Select] → [Cinematic Intro]
-↓
-[Level Select]
-↓
-[Gameplay Loop: Explore → Puzzle → Collect → Progress]
-↓
-[Level Complete] → [Next Level or Greenhouse]
+```mermaid
+stateDiagram-v2
+    Main_Menu --> Player_Select
+    Player_Select --> Level_Select
+    Level_Select --> level_1
+    Level_Select --> level_other
+    level_1 --> Cinematic
+    level_other --> Selected_Level
+    Cinematic --> Selected_Level
+    Selected_Level --> Game_Loop
+    Game_Loop --> level_complete
+    level_complete --> next_level
+```
 
 ---
 
