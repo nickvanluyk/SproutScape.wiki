@@ -11,8 +11,7 @@ Welcome to the official wiki for **SproutScape**! Here, you will find all the im
 - [📦 Pipeline Overview](https://github.com/spookyboy2000/SproutScape/wiki/Pipeline)  
 - [🔄 Version Control Conventions](https://github.com/spookyboy2000/SproutScape/wiki/Gitflow)  
 
-## 🏠 Project Management  
-- [💑 Meeting Notes](https://github.com/spookyboy2000/SproutScape/wiki/Notulen)  
+## 🏠 Project Management   
 - [📅 Agile Planning](https://github.com/spookyboy2000/SproutScape/wiki/Agile-Planning)  
 - [🎥 Test Footage](https://github.com/spookyboy2000/SproutScape/wiki/Testfootage)  
 
