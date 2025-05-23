@@ -26,16 +26,9 @@ The development pipeline consists of the following phases:
 ---  
 
 ## 💬 **Communication**  
-We use Discord for internal communication to discuss any team or project-related matters.  
+We use Discord for internal communication to discuss any team or project-related matters, and to do Stand-Up's and Stand-Down's   
 
-We use a Discord bot for:  
-- Daily reminders to write our stand-downs in Discord.  
-- Creating threads every workday with the corresponding date for stand-downs.  
-- Tracking absences using AI.  
-
-![Communication Example](https://github.com/user-attachments/assets/dca5bee8-18c3-41bf-bb0a-a46e54bda9f8)  
-
-![Bot Example](https://github.com/user-attachments/assets/d3449f53-5758-41fe-abf7-2cf6cafe01ef)  
+![Communication Example](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/Example-Comunication_SproutScape.png)  
 
 ---  
 
