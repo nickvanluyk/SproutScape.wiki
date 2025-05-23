@@ -15,16 +15,53 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 ### 1. Folder Structure
 
 ```
-/Content
-  /Blueprints
-    /Player
-    /UI
-    /GameLogic
-  /Sprites
-  /Meshes
-  /Animations
-  /UI
-  /Audio
+|-- Content
+    |-- SproutScape
+        |-- Art
+        |   |-- Industrial
+        |   |   |-- Ambient
+        |   |   |-- Machinery
+        |   |   |-- Pipes
+        |   |-- Nature
+        |   |   |-- Ambient
+        |   |   |-- Foliage
+        |   |   |-- Rocks
+        |   |   |-- Trees
+        |   |-- Office
+        |-- Characters
+        |   |-- Bob
+        |   |-- Common
+        |   |   |-- Animations
+        |   |   |-- Audio
+      
+        |-- Core
+        |   |-- Characters
+        |   |-- Engine
+        |   |-- GameModes
+        |   |-- Interactables
+        |   |-- Pickups
+        |   |-- Weapons
+        |-- Effects
+        |   |-- Electrical
+        |   |-- Fire
+        |   |-- Weather
+        |-- <a href="#2.4">Maps</a>
+        |   |-- Campaign1
+        |   |-- Campaign2
+        |-- <a href="#2.8">MaterialLibrary</a>
+        |   |-- Debug
+        |   |-- Metal
+        |   |-- Paint
+        |   |-- Utility
+        |   |-- Weathering
+        |-- Placeables
+        |   |-- Pickups
+        |-- Weapons
+            |-- Common
+            |-- Pistols
+            |   |-- DesertEagle
+            |   |-- RocketPistol
+            |-- Rifles
 ```
 
 ### 2. Main Components
@@ -33,6 +70,9 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 - **PlayerController\_3D**: Controls for 3D character
 - **GameMode\_Coop**: Handles game flow and rules
 - **BP\_GameInstance**: Multiplayer session management
+- **BP\_RoombaPuzzel**: first puzzel 2D player activates the roomba so that the 3D player can move on
+- **BP\_WashBot**: Second puzzel 3d player makes a bridge with the washbot for the 2D Player
+
 
 ---
 
@@ -40,7 +80,6 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 
 ### Network Type
 
-- **Steam**: Integrated using Steam Online Subsystem
 - **Local**: Supports LAN using UE5 default networking
 
 ### Blueprint Integration
@@ -50,9 +89,12 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 
 ### Session Flow
 
-1. Host creates session
-2. Client joins via session search
-3. GameMode sets appropriate character and map
+1. 2 Players startup the game
+2. The players choose characters
+3. Gamestarts 
+4. players spawn in assigned to the right controller
+5. Game gets played
+
 
 ---
 
