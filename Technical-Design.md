@@ -118,7 +118,7 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
   - 2D Player clears the way for 3D
   - 3D player creates bridge for the 2D player 
   - 3D player rotates pipes so that the 2D player can move forward
-  - 
+  
 
 ---
 
