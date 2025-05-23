@@ -1,7 +1,7 @@
 # 🎮 Playtest Feedback Report
 
 ## 📽️ Test Footage Overview
-- **Video Demo**: [TestFootage](https://youtu.be/vc3LqmHvPKY)
+- **Video Demo**: [TestFootage](https://youtu.be/vc3LqmHvPKY), [Download](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/SproutScape_Playtest_1_Recording%202025-05-23%20115919.mp4)
 - **Date of Playtest**: 22/05/2025
 - **Platform/Location**: Windows Laptop, In-person
 - **Participants**: 2, average gamer
