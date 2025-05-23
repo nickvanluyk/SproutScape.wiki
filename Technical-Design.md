@@ -104,7 +104,7 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 
 - Sprite-based character
 - Platformer movement
-- Can fit into narrow spaces and interact with small objects
+- Reach Places 3D can not
 
 ### 3D Player
 
@@ -115,8 +115,10 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 
 - Require both players to complete
 - Examples:
-  - 2D player activates a lever to open a gate for 3D player
-  - 3D player moves large objects to create a path for 2D player
+  - 2D Player clears the way for 3D
+  - 3D player creates bridge for the 2D player 
+  - 3D player rotates pipes so that the 2D player can move forward
+  - 
 
 ---
 
@@ -131,6 +133,8 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
 
 - Uses Enhanced Input system
 - Separate mappings for 2D and 3D players
+- Controler Mapping for 2D
+- Keyboad mapping for 3D
 
 
 ---
