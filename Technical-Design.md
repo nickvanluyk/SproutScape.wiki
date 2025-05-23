@@ -45,10 +45,10 @@ This project is a cooperative game that features both 2D and 3D gameplay mechani
         |   |-- Electrical
         |   |-- Fire
         |   |-- Weather
-        |-- <a href="#2.4">Maps</a>
+        |-- Maps
         |   |-- Campaign1
         |   |-- Campaign2
-        |-- <a href="#2.8">MaterialLibrary</a>
+        |-- MaterialLibrary
         |   |-- Debug
         |   |-- Metal
         |   |-- Paint
