@@ -1,20 +1,22 @@
 # 🎮 Playtest Feedback Report
 
 ## 📽️ Test Footage Overview
-- **Video Demo**: [TestFootage](https://youtu.be/vc3LqmHvPKY), [Download](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/SproutScape_Playtest_1_Recording%202025-05-23%20115919.mp4)
-- **Date of Playtest**: 22/05/2025
+- **Video Demo**: [TestFootage](https://www.youtube.com/watch?v=0BOyzL-aFXI), [Download](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/SproutScape_Playtest_1_Recording%202025-05-23%20115919.mp4)
+- **Date of Playtest**: 27/05/2025
 - **Platform/Location**: Windows Laptop, In-person
-- **Participants**: 2, average gamer
+- **Participant 1**: Player 1 = Anouk 23 (Speelt hier en daar Games op de Nintendo switch en Playstation)
+- **Participant 2**: Player 2 = Timo 23 (Speelt hier en daar Games op playstation en Nintendo switch en heel soms ook nog op de computer)
+                   
 
 ---
 
-## 🧪 Feedback Summary
+## 🧪 Feedback Summary Player 1
 
-| Area             | Feedback                               | Source (Player/Observer) | Priority (High/Med/Low) |
-|------------------|----------------------------------------|---------------------------|--------------------------|
-| Gameplay         | Can Feel like the 3D character is meant to be hard to move around with.                     | Player                | Low         |
-| Visual Design    | Hard to know where to jump to or where you can walk on in 2D.        | Observer / Player                  | High                   |
-| Bugs             | when using lever and u walk away halfway trough it hides for ever.          | Player                  | High                     |
+| Area             | Feedback                               | Source (Player/Observer) | 
+|------------------|----------------------------------------|---------------------------|
+| Gameplay         |                                        | Player 1 
+| Visual Design    | Hard to know where to jump to or where you can walk on in 2D.        |Player 1                  
+| Bugs             | when using lever and u walk away halfway trough it hides for ever.          | Player 1                  
 
 ---
 
