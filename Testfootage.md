@@ -14,17 +14,17 @@
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         |                                        | Player 1 
-| Visual Design    | Hard to know where to jump to or where you can walk on in 2D.        |Player 1                  
-| Bugs             | when using lever and u walk away halfway trough it hides for ever.          | Player 1  
+| Gameplay         | Ik  vergat steeds welke knoppen ik moest klikken                                       | Player 1 
+| Visual Design    | in het begin van het spel een UI element toevoegen met de controls       |Player 1                  
+| Bugs             | None      | Player 1  
          
 ## 🧪 Feedback Summary Player 2
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         |                                        | Player 2
-| Visual Design    | Hard to know where to jump to or where you can walk on in 2D.        |Player 2                
-| Bugs             | when using lever and u walk away halfway trough it hides for ever.          | Player 2                  
+| Gameplay         | Mag meer uitgewerkt worden daarnaast mogen er meer levels in en een duidleijk eindscherm.                                    | Player 2
+| Visual Design    | Duidelijk waar je naartoe kon springen door de blauwe lampjesm maar er moet wel een mooie transiition na dat de cutscene af is.        |Player 2                
+| Bugs             | None        | Player 2                  
        
 
 ---
@@ -32,19 +32,16 @@
 ## 🔄 Processing & Action Plan
 
 ### 🎮 Gameplay Mechanics
-- **Feedback**: Can Feel like the 3D character is meant to be hard to move around with.
-- **Action Taken**: Had multiple people test the 3D Player
-- **Result**: Improved responsiveness in follow-up playtest.
+- **Feedback**: Meer Levels, Duidelijk einde.
+- **Action Taken**: Na overleg zijn we er achter gekomen dat nog een twee de level niet gaat lukken
+
 
 ### 🎨 Visual Design
-- **Feedback**: 2D player doesnt know where to go.
-- **Action Taken**: added lights to 2D plane to see where you have to go.
-- **Result**: Improved responsiveness in follow-up playtest.
+- **Feedback**: UI Element Met Controls.
+- **Action Taken**: Nieuwe userStory aan maken voor deze feature in de game.
 
-### 🐛 Bug Fixes
-- **Feedback**: when using lever and u walk away halfway trough it hides for ever.
-- **Action Taken**: Fixed that the ui of the lever doesnt hide when u walk out of it.
-- **Result**: UI doesnt hide forever and only hides when u need it to hide.
+
+
 
 ---
 
