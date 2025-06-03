@@ -14,8 +14,8 @@
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         | Als ik Player 2 aan het                                        | Player 1 
-| Visual Design    | in het begin van het spel een UI element toevoegen met de controls       |Player 1                  
+| Gameplay         | Als ik Player 2 aan het helpen ben vergeet ik zelf te bewegen                                       | Player 1 
+| Visual Design    | zag er erg leuk uit    |Player 1                  
 | Bugs             | None      | Player 1  
          
 ## 🧪 Feedback Summary Player 2
@@ -23,7 +23,7 @@
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
 | Gameplay         | Het doel en de controls zijn onduidelijk.                                    | Player 2
-| Visual Design    | Duidelijk waar je naartoe kon springen door de blauwe lampjesm maar er moet wel een mooie transiition na dat de cutscene af is.        |Player 2                
+| Visual Design    | het ziet er erg leuk uit.        |Player 2                
 | Bugs             | None        | Player 2                  
        
 
@@ -32,8 +32,8 @@
 ## 🔄 Processing & Action Plan
 
 ### 🎮 Gameplay Mechanics
-- **Feedback**: Meer Levels, Duidelijk einde.
-- **Action Taken**: Na overleg zijn we er achter gekomen dat nog een twee de level niet gaat lukken
+- **Feedback**: Duidelijker Doel van het spel en duidelijke controls.
+- **Action Taken**: ...
 
 
 ### 🎨 Visual Design
