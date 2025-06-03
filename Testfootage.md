@@ -16,7 +16,16 @@
 |------------------|----------------------------------------|---------------------------|
 | Gameplay         |                                        | Player 1 
 | Visual Design    | Hard to know where to jump to or where you can walk on in 2D.        |Player 1                  
-| Bugs             | when using lever and u walk away halfway trough it hides for ever.          | Player 1                  
+| Bugs             | when using lever and u walk away halfway trough it hides for ever.          | Player 1  
+         
+## 🧪 Feedback Summary Player 2
+
+| Area             | Feedback                               | Source (Player/Observer) | 
+|------------------|----------------------------------------|---------------------------|
+| Gameplay         |                                        | Player 2
+| Visual Design    | Hard to know where to jump to or where you can walk on in 2D.        |Player 2                
+| Bugs             | when using lever and u walk away halfway trough it hides for ever.          | Player 2                  
+       
 
 ---
 
