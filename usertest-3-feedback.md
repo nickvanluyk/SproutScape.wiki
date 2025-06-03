@@ -14,7 +14,7 @@
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         |                                        | Player 1 
+| Gameplay         | Ik zou wel meer levels willen zien                                       | Player 1 
 | Visual Design    | De UI van de lever laat niet correct zien hoelang je hem vast moet houden.   |Player 1                  
 | Bugs             | Het zorgde voor wat vertraging maar het is geen bug.   | Player 1  
          
@@ -22,7 +22,7 @@
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         |                                        | Player 2
+| Gameplay         |  meer levels om te spelen                                      | Player 2
 | Visual Design    |  De UI van de lever laat niet correct zien hoelang je hem vast moet houden .       |Player 2                
 | Bugs             | Geen bug, wel erg irritant.        | Player 2                  
        
