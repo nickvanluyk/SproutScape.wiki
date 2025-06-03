@@ -12,8 +12,8 @@
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         | Ik zou wel meer levels willen zien.                                       | Player 1 
-| Visual Design    | De UI van de lever laat niet correct zien hoelang je hem vast moet houden.   |Player 1                  
+| Gameplay         | Ik vond het wat kort.                                      | Player 1 
+| Visual Design    | Het zag er goed uit.   |Player 1                  
 | Bugs             | Dat er twee keer een speler 1 kan spawnen.    | Player 1  
          
 ## 🧪 Feedback Summary Player 2
@@ -30,14 +30,14 @@
 ## 🔄 Processing & Action Plan
 
 ### 🎮 Gameplay Mechanics
-- **Feedback**: Meer levels.
-- **Action Taken**: Wij waren bezig met meer levels maar doordat de scope van de game te groot was hebben we het maar niet gedaan.
-- **Result**: Er zijn meer levels gemaakt maar niet af.
+- **Feedback**: het zou leuk zijn als je zelf zou kunnen kiezen welke speler je bent.
+- **Action Taken**: ...
+- **Result**: ...
 
 ### 🎨 Visual Design
-- **Feedback**: De UI van de lever loopt niet gelijk met de progressie.
-- **Action Taken**: We hebben de tijd van hoelang je de lever ingedrukt moet houden aangepast.
-- **Result**: Nu zou het gelijk met de UI moeten lopen
+- **Feedback**: De doorzichtigheid van het glas van speler 1 is net iets te effectief.
+- **Action Taken**: ...
+- **Result**: ...
 ---
 
 ## 🗂️ Links & Resources
