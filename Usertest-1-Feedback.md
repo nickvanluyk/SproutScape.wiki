@@ -14,7 +14,7 @@
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         | Ik  vergat steeds welke knoppen ik moest klikken                                       | Player 1 
+| Gameplay         | Als ik Player 2 aan het                                        | Player 1 
 | Visual Design    | in het begin van het spel een UI element toevoegen met de controls       |Player 1                  
 | Bugs             | None      | Player 1  
          
@@ -22,7 +22,7 @@
 
 | Area             | Feedback                               | Source (Player/Observer) | 
 |------------------|----------------------------------------|---------------------------|
-| Gameplay         | Het doel is onduidelijk.                                    | Player 2
+| Gameplay         | Het doel en de controls zijn onduidelijk.                                    | Player 2
 | Visual Design    | Duidelijk waar je naartoe kon springen door de blauwe lampjesm maar er moet wel een mooie transiition na dat de cutscene af is.        |Player 2                
 | Bugs             | None        | Player 2                  
        
