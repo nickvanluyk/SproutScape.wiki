@@ -33,7 +33,7 @@
 
 ### 🎮 Gameplay Mechanics
 - **Feedback**: Meer Levels, Duidelijk einde.
-- **Action Taken**: Na overleg zijn we er achter gekomen dat nog een twee de level niet gaat lukken
+- **Action Taken**: ...
 
 
 ### 🎨 Visual Design
