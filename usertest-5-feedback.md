@@ -4,8 +4,8 @@
 - **Video Demo**: [TestFootage](https://www.youtube.com/watch?v=-uAPBhEAxbg), [Download](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/SproutScape_Playtest_1_Recording%202025-05-23%20115919.mp4)
 - **Date of Playtest**: 28/05/2025
 - **Platform/Location**: Windows Laptop, In-person
-- **Participant 1**: Player 1 = Bor 19 Jaar, Speelt 2D platformer, 3D OpenWorld RPG, Story Games. Game Developer/Artist
-- **Participant 2**: Mauro 19 Jaar, Speelt Action RPG, FPS, Gacha Games. Game Developer
+- **Participant 1**: Player 1 = Nomi 19 Jaar, Speelt MOBA Games, gacha games en telefoon games. GameArtist
+- **Participant 2**: Player 2 = Quinten 19 Jaar, voornameljk FPS en Survival games
 ---
 
 ## 🧪 Feedback Summary Player 1
