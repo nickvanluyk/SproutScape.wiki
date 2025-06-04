@@ -34,12 +34,12 @@
 ### 🎮 Gameplay Mechanics
 - **Feedback**: Duidelijker Doel van het spel en duidelijke controls.
 - **Action Taken**: ...
-
+- **Result**: ...
 
 ### 🎨 Visual Design
 - **Feedback**: UI Element Met Controls.
-- **Action Taken**: Nieuwe userStory aan maken voor deze feature in de game.
-
+- **Action Taken**: ...
+- **Result**: ...
 
 
 
