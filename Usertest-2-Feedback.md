@@ -34,12 +34,12 @@
 ### 🎮 Gameplay Mechanics
 - **Feedback**: Meer Levels, Duidelijk einde.
 - **Action Taken**: ...
-
+- **Result**: ...
 
 ### 🎨 Visual Design
 - **Feedback**: UI Element Met Controls.
-- **Action Taken**: Nieuwe userStory aan maken voor deze feature in de game.
-
+- **Action Taken**: ...
+- **Result**: ...
 
 
 
