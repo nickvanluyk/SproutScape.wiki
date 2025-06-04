@@ -31,8 +31,8 @@
 
 ### 🎮 Gameplay Mechanics
 - **Feedback**: check de hitbox van de platformen na.     
-- **Action Taken**: we gaan de platformen aanpassen.
-- **Result**: de platformen van de 2D speler zouden nu beter zijn om op te springen.
+- **Action Taken**: ...
+- **Result**: ...
 
 ### 🎨 Visual Design
 - **Feedback**:  een visueel effect wanneer je met iets interact zou wel leuk zijn.
