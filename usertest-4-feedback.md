@@ -5,7 +5,7 @@
 - **Date of Playtest**: 28/05/2025
 - **Platform/Location**: Windows Laptop, In-person
 - **Participant 1**: Player 1 = Bor 19 Jaar, Speelt 2D platformer, 3D OpenWorld RPG, Story Games. Game Developer/Artist
-- **Participant 2**: Mauro 19 Jaar, Speelt Action RPG, FPS, Gacha Games. Game Developer
+- **Participant 2**: Player 2 = Mauro 19 Jaar, Speelt Action RPG, FPS, Gacha Games. Game Developer
 ---
 
 ## 🧪 Feedback Summary Player 1
