@@ -33,13 +33,13 @@
 
 ### 🎮 Gameplay Mechanics
 - **Feedback**: Meer levels.
-- **Action Taken**: Wij waren bezig met meer levels maar doordat de scope van de game te groot was hebben we het maar niet gedaan.
-- **Result**: Er zijn meer levels gemaakt maar niet af.
+- **Action Taken**: ...
+- **Result**: ...
 
 ### 🎨 Visual Design
 - **Feedback**: De UI van de lever loopt niet gelijk met de progressie.
-- **Action Taken**: We hebben de tijd van hoelang je de lever ingedrukt moet houden aangepast.
-- **Result**: Nu zou het gelijk met de UI moeten lopen
+- **Action Taken**: ...
+- **Result**: ...
 ---
 
 ## 🗂️ Links & Resources
