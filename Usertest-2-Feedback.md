@@ -29,14 +29,16 @@
 
 ---
 
-## 🔄 Processing & Action Plan
-
-
-See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
-
-
+### 🔍 Analyse
+De behoefte aan een controls-overlay en duidelijkheid in structuur (eindes, levelstructuur) komt in beide feedbacks sterk naar voren. Ook is er behoefte aan polish van transitions en pacing.
 
 ---
+
+### 🔄 Actiepunten
+Zie: [Trello – Sprint 4](https://trello.com/b/2rNyXms5)
+
+---
+
 
 ## 🗂️ Links & Resources
 - **GitHub Repository**: [Github Repository](https://github.com/spookyboy2000/SproutScape)
