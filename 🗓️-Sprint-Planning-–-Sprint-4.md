@@ -17,6 +17,8 @@ Het doel van deze sprint is het uitvoeren van vijf kwalitatieve usertesten, het 
 
 ## 📋 2. Retrospective vorige sprint
 
+![pic](https://github.com/spookyboy2000/SproutScape/blob/5272913289e57fc2fb603721ae955301de207564/Github-Media/Retrospective.jpg)
+
 Tijdens de retrospective van Sprint 3 kwamen de volgende verbeterpunten naar voren:
 
 - **Betere communicatie binnen het team**  
