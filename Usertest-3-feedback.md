@@ -31,15 +31,10 @@
 
 ## 🔄 Processing & Action Plan
 
-### 🎮 Gameplay Mechanics
-- **Feedback**: Meer levels.
-- **Action Taken**: ...
-- **Result**: ...
 
-### 🎨 Visual Design
-- **Feedback**: De UI van de lever loopt niet gelijk met de progressie.
-- **Action Taken**: ...
-- **Result**: ...
+See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
+
+
 ---
 
 ## 🗂️ Links & Resources
