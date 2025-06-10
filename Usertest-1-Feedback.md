@@ -29,10 +29,13 @@
 
 ---
 
-## 🔄 Processing & Action Plan
+### 🔍 Analyse
+Deze test benadrukt dat spelers, met name minder ervaren gamers, moeite hebben met het begrijpen van het speldoel en de besturing. Dit wijst op de noodzaak van betere onboarding en UI-hints.
 
-See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
+---
 
+### 🔄 Actiepunten
+Zie: [Trello – Sprint 4](https://trello.com/b/2rNyXms5)
 
 ---
 
