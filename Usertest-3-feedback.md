@@ -30,7 +30,7 @@
 ---
 
 ### 🔍 Analyse
-Beide spelers misten diepgang en ervaarden onduidelijkheid in interactie. De UI voor objectinteractie is een knelpunt en werd dus herhaaldelijk genoemd.
+Beide spelers misten diepgang en ervaarde onduidelijkheid in de interactie. De UI voor objectinteractie is een verbeterpunt dat vaker is genoemd.
 
 ---
 
