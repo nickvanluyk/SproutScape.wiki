@@ -8,7 +8,7 @@ This retry is being handled by **3 developers**, focusing on improving both our 
 
 ---
 
-## 🔄 Retrospective – Final Sprint
+## 🔄 Retrospective – sprrint 3 || CGI
 
 ### 🟢 Start
 - Being realistic with sprint goals and time constraints.
