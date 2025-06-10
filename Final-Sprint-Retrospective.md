@@ -1,55 +1,61 @@
-# Final Sprint Retrospective – Game Project
+# 🔁 Final Sprint Retrospective – Sprint 4 (CGI)
 
-## 🕹️ Project Overview
+## 🕹️ Project Context
 
-This retrospective reflects on the final sprint of our game project, which involved **5 artists** and **3 developers**. The final objective was to complete and deliver the project to our teachers. While we completed a significant portion of the work, the final result fell short in some areas, leading us to redo the project through a **CGI (Controlled Group Instruction)** submission.
+Deze retrospective reflecteert op **Sprint 3** én de doorstart naar onze **CGI-herkansing (Sprint 4)**.  
 
-This retry is being handled by **3 developers**, focusing on improving both our output and our process. The feedback below was gathered during an in-person whiteboard retrospective and is now documented here for transparency and future improvement.
+De originele sprint bestond uit **5 artists en 3 developers**. Het eindproduct voldeed helaas niet volledig aan de verwachtingen, wat resulteerde in deze herkansing. De CGI-aanpak wordt nu uitgevoerd door een team van **3 developers**, met een focus op technische kwaliteit, realistische planning en betere samenwerking.
+
+De onderstaande inzichten kwamen voort uit een **whiteboard-retrospective** tijdens een teamoverleg. Ze zijn hier vastgelegd ter ondersteuning van de CGI-evaluatie en toekomstige verbeteringen.
+
 
 ![pic](https://github.com/spookyboy2000/SproutScape/blob/5272913289e57fc2fb603721ae955301de207564/Github-Media/Retrospective.jpg)
 
----
-
-## 🔄 Retrospective – sprrint 3 || CGI
-
-### 🟢 Start
-- Being realistic with sprint goals and time constraints.
-- Taking more initiative and ownership over deliverables.
-- Communicating blockers or misalignments early and clearly.
-- Structuring meetings to allow equal say across disciplines (not just voting).
-
-### 🔴 Stop
-- Letting majority votes override feasibility concerns.
-- Waiting until the last minute to deliver or decide.
-- Saying “yes” to everything without considering developer capacity.
-
-### ✅ Keep
-- Strong team creativity and visual design quality.
-- Openness to feedback and willingness to retry.
-- Using documentation and visuals to express ideas clearly.
-
-### ➕ More
-- Developer-led discussions around technical feasibility.
-- Check-ins during sprints to catch issues sooner.
-- Time dedicated to planning and prioritization.
-
-### ➖ Less
-- Overpromising on scope without technical evaluation.
-- One-sided decision-making based on majority votes.
-- Passive involvement – everyone needs to stay engaged.
 
 ---
 
-## 👥 Participants
+## 🔄 Retrospective Feedback
 
-- **Current retry team**: 3 Developers  
-- **Original sprint team**: 5 Artists, 3 Developers
+### 🟢 Start Doing
+- Realistischer plannen op basis van beschikbare tijd.
+- Meer eigenaarschap nemen over individuele deliverables.
+- Blokkades of misverstanden eerder en actiever communiceren.
+- Meetings beter structureren zodat iedereen gelijkwaardig input kan geven (geen stem-overmacht).
+
+### 🔴 Stop Doing
+- Feasibiliteit negeren ten gunste van meerderheidssstemmen.
+- Besluiten of opleveringen uitstellen tot het laatste moment.
+- Alles ‘ja’ zeggen zonder de developer-capaciteit te checken.
+
+### ✅ Keep Doing
+- Creatieve kracht en visuele kwaliteit van het team.
+- Openstaan voor feedback en bereidheid om te itereren.
+- Gebruik van documentatie, visuals en wireframes om ideeën te verduidelijken.
+
+### ➕ Do More
+- Technische haalbaarheid eerder bespreken (dev-geleide keuzes).
+- Mid-sprint check-ins om problemen tijdig te signaleren.
+- Bewuste tijd nemen voor planning en prioritering.
+
+### ➖ Do Less
+- Scope beloven zonder eerst technische check.
+- Besluitvorming puur op basis van groepsdruk/artistieke meerderheid.
+- Passieve houding tijdens overleggen – iedereen moet actief betrokken blijven.
 
 ---
 
-## 📝 Notes
+## 👥 Teamstructuur
 
-- This document supports our CGI delivery and aims to demonstrate reflection and learning.
-- Whiteboard photos are available and can be added as references in the repo.
-- Our goal moving forward is to work smarter, communicate better, and produce a realistic, high-quality product.
+| Fase | Teamleden                        |
+|------|----------------------------------|
+| Originele sprint | 5 Artists, 3 Developers |
+| CGI Herkansing   | 3 Developers (inclusief Lead Dev) |
+
+---
+
+## 📝 Notities
+
+- Deze documentatie is onderdeel van de herkansingsinlevering (CGI).
+- Whiteboard-foto’s zijn beschikbaar ter referentie (op aanvraag of in repo).
+- De focus in deze sprint ligt op: **slimmer werken, duidelijker communiceren, en een technisch haalbaar product opleveren**.
 
