@@ -29,11 +29,13 @@
 
 ---
 
-## 🔄 Processing & Action Plan
+### 🔍 Analyse
+Beide spelers misten diepgang en ervaarden onduidelijkheid in interactie. De UI voor objectinteractie is een knelpunt en werd dus herhaaldelijk genoemd.
 
+---
 
-See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
-
+### 🔄 Actiepunten
+Zie: [Trello – Sprint 4](https://trello.com/b/2rNyXms5)
 
 ---
 
