@@ -6,6 +6,8 @@ This retrospective reflects on the final sprint of our game project, which invol
 
 This retry is being handled by **3 developers**, focusing on improving both our output and our process. The feedback below was gathered during an in-person whiteboard retrospective and is now documented here for transparency and future improvement.
 
+![pic](https://github.com/spookyboy2000/SproutScape/blob/5272913289e57fc2fb603721ae955301de207564/Github-Media/Retrospective.jpg)
+
 ---
 
 ## 🔄 Retrospective – sprrint 3 || CGI
