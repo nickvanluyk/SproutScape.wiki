@@ -58,7 +58,7 @@ De verwerking bestond uit:
 |----------------|------------------------------------|--------------|
 | Nick (Lead)    | Level 2, UI, Lever Bug, controls UI   | Op basis van 5x terugkerende frustratie in test |
 | Bas       | Improving 3D movement (mostly the jump control)     | Gebaseerd op Feedback van de 5 usertests       |
-| Edgar       | Particle effect voor als je interact   | Particle effect toegevoegd aan interactions voor duidelijke feedback         |
+| Edgar       | Particle effect voor als je interact   | Particle effect toegevoegd aan interactions voor duidelijke feedback als feedback uit de usertests        |
 
 ---
 
