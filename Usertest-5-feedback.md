@@ -27,11 +27,13 @@
 
 ---
 
-## 🔄 Processing & Action Plan
+### 🔍 Analyse
+Beide spelers misten duidelijke interactie-feedback en controle-instructies. Er is ook behoefte aan technische polish zoals hitboxes.
 
+---
 
-See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
-
+### 🔄 Actiepunten
+Zie: [Trello – Sprint 4](https://trello.com/b/2rNyXms5)
 
 ---
 
