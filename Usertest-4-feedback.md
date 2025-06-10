@@ -29,20 +29,10 @@
 
 ## 🔄 Processing & Action Plan
 
-### 🎮 Gameplay Mechanics
-- **Feedback**: het zou leuk zijn als je zelf zou kunnen kiezen welke speler je bent.
-- **Action Taken**: ...
-- **Result**: ...
 
-### 🎨 Visual Design
-- **Feedback**: De doorzichtigheid van het glas van speler 1 is net iets te effectief.
-- **Action Taken**: ...
-- **Result**: ...
+See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
 
-### 🐛 Bug Fixes
-- **Feedback**: Soms dan spawnen er twee versies van player 1
-- **Action Taken**: ...
-- **Result**: ...
+
 ---
 
 ## 🗂️ Links & Resources
