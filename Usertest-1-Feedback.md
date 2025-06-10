@@ -4,7 +4,7 @@
 - **Video Demo**: [TestFootage](https://www.youtube.com/watch?v=0BOyzL-aFXI), [Download](https://github.com/spookyboy2000/SproutScape/blob/master/Github-Media/Usertests%201/SproutScape_UserTest_1_Complete.mp4)
 - **Date of Playtest**: 27/05/2025
 - **Platform/Location**: Windows Laptop, In-person
-- **Participant 1**: Player 1 = Leo 54 jaar (Vroeger wel is met een controller gegamed (jaare 90)).
+- **Participant 1**: Player 1 = Leo 54 jaar (Vroeger wel is met een controller gegamed (jaren 90)).
 - **Participant 2**: Player 2 = Nicolette 50 jaar (speelt mobile games).
                    
 
