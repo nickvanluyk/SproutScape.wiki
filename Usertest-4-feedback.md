@@ -24,14 +24,15 @@
 | Visual Design    | De doorzichtigheid van speler 1 is net iets te sterk.      |Player 2                
 | Bugs             | Dat er twee keer een speler 1 kan spawnen.      | Player 2                  
        
+---
+
+### 🔍 Analyse
+Deze test leverde concrete verbeterpunten op zoals role selection, transparantie-aanpassing, en bugfixing rond spawnlogica. Duidelijke en bruikbare feedback.
 
 ---
 
-## 🔄 Processing & Action Plan
-
-
-See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
-
+### 🔄 Actiepunten
+Zie: [Trello – Sprint 4](https://trello.com/b/2rNyXms5)
 
 ---
 
