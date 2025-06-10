@@ -29,15 +29,8 @@
 
 ## 🔄 Processing & Action Plan
 
-### 🎮 Gameplay Mechanics
-- **Feedback**: check de hitbox van de platformen na.     
-- **Action Taken**: ...
-- **Result**: ...
 
-### 🎨 Visual Design
-- **Feedback**:  een visueel effect wanneer je met iets interact zou wel leuk zijn.
-- **Action Taken**: ...
-- **Result**: ...
+See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
 
 
 ---
