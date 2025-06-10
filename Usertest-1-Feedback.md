@@ -31,16 +31,7 @@
 
 ## 🔄 Processing & Action Plan
 
-### 🎮 Gameplay Mechanics
-- **Feedback**: Duidelijker Doel van het spel en duidelijke controls.
-- **Action Taken**: ...
-- **Result**: ...
-
-### 🎨 Visual Design
-- **Feedback**: UI Element Met Controls.
-- **Action Taken**: ...
-- **Result**: ...
-
+See [Trello](https://trello.com/b/2rNyXms5) for the actions taken.
 
 
 ---
