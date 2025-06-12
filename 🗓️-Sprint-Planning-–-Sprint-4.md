@@ -69,7 +69,6 @@ De verwerking bestond uit:
 - **Trello** – Takenplanning en voortgang
 - **Unreal Engine** – Game development
 - **GitHub** – Versiebeheer (feature branches per update)
-- **Stand-ups** – Maandag, woensdag, vrijdag
 
 ---
 
