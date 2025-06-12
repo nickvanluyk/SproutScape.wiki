@@ -58,8 +58,8 @@ De verwerking bestond uit:
 
 | Teamlid        | Feature / Verbetering              | Beschrijving |
 |----------------|------------------------------------|--------------|
-| Nick (Lead)    | Level 2, Level 4, UI, Lever Bug, controls UI   | Op basis van 5x terugkerende frustratie in test |
-| Bas       | Improving 3D movement (mostly the jump control), Level 3   | Gebaseerd op Feedback van de 5 usertests       |
+| Nick (Lead)    | Level 2, Level 4, UI, Lever Bug, controls UI, Removable Wall Mechanic, Door that opens with multiple people interacting at the same time Mechanic   | Op basis van 5x terugkerende frustratie in test |
+| Bas       | Improving 3D movement (mostly the jump control), Level 3, New Bridge mechanic   | Gebaseerd op Feedback van de 5 usertests       |
 | Edgar       | Particle effect voor als je interact   | Particle effect toegevoegd aan interactions voor duidelijke feedback als feedback uit de usertests        |
 
 ---
