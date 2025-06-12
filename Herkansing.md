@@ -37,3 +37,9 @@ Reflectie op de samenwerking en workflow van de vorige sprint, inclusief verbete
 Hier staat onze volledige backlog met user stories, taakverdeling, labels en voortgang per feature.
 
 ---
+
+## 📌 Latest Build
+
+🔗 [v0.0.3-alpha](https://github.com/spookyboy2000/SproutScape/releases/tag/v0.0.3-alpha)
+
+---
